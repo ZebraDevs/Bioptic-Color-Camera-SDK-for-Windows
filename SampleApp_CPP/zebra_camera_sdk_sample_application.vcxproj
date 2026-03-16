@@ -39,7 +39,7 @@
     <ProjectGuid>{F9233B01-7C96-4440-8111-313E1EBC617A}</ProjectGuid>
     <Keyword>MFCProj</Keyword>
     <RootNamespace>ZebraCameraSDKSampleApplication</RootNamespace>
-    <WindowsTargetPlatformVersion>10.0.17763.0</WindowsTargetPlatformVersion>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
     <ProjectName>zebra_camera_sdk_sample_application</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
@@ -135,50 +135,50 @@
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <LinkIncremental>true</LinkIncremental>
-    <OutDir>$(SolutionDir)\Output\$(Platform)\$(Configuration)\</OutDir>
-    <IntDir>$(SolutionDir)\Intermediate\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
+    <OutDir>$(SolutionDir)\bin\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)\bin\intermediate\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
     <TargetName>Bioptic Color Camera Sample App (CPP)</TargetName>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DevDebug|x64'">
     <LinkIncremental>true</LinkIncremental>
-    <OutDir>$(SolutionDir)\Output\$(Platform)\$(Configuration)\</OutDir>
-    <IntDir>$(SolutionDir)\Intermediate\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
+    <OutDir>$(SolutionDir)\bin\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)\bin\intermediate\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
     <TargetName>Bioptic Color Camera Sample App (CPP)</TargetName>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <LinkIncremental>true</LinkIncremental>
-    <OutDir>$(SolutionDir)\Output\$(Platform)\$(Configuration)\</OutDir>
-    <IntDir>$(SolutionDir)\Intermediate\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
+    <OutDir>$(SolutionDir)\bin\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)\bin\intermediate\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
     <TargetName>Bioptic Color Camera Sample App (CPP)</TargetName>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DevDebug|Win32'">
     <LinkIncremental>true</LinkIncremental>
-    <OutDir>$(SolutionDir)\Output\$(Platform)\$(Configuration)\</OutDir>
-    <IntDir>$(SolutionDir)\Intermediate\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
+    <OutDir>$(SolutionDir)\bin\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)\bin\intermediate\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
     <TargetName>Bioptic Color Camera Sample App (CPP)</TargetName>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
     <LinkIncremental>false</LinkIncremental>
-    <OutDir>$(SolutionDir)\Output\$(Platform)\$(Configuration)\</OutDir>
-    <IntDir>$(SolutionDir)\Intermediate\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
+    <OutDir>$(SolutionDir)\bin\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)\bin\intermediate\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
     <TargetName>Bioptic Color Camera Sample App (CPP)</TargetName>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DevRelease|Win32'">
     <LinkIncremental>false</LinkIncremental>
-    <OutDir>$(SolutionDir)\Output\$(Platform)\$(Configuration)\</OutDir>
-    <IntDir>$(SolutionDir)\Intermediate\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
+    <OutDir>$(SolutionDir)\bin\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)\bin\intermediate\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
     <TargetName>Bioptic Color Camera Sample App (CPP)</TargetName>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <LinkIncremental>false</LinkIncremental>
-    <OutDir>$(SolutionDir)\Output\$(Platform)\$(Configuration)\</OutDir>
-    <IntDir>$(SolutionDir)\Intermediate\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
+    <OutDir>$(SolutionDir)\bin\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)\bin\intermediate\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
     <TargetName>Bioptic Color Camera Sample App (CPP)</TargetName>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DevRelease|x64'">
     <LinkIncremental>false</LinkIncremental>
-    <OutDir>$(SolutionDir)\Output\$(Platform)\$(Configuration)\</OutDir>
-    <IntDir>$(SolutionDir)\Intermediate\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
+    <OutDir>$(SolutionDir)\bin\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)\bin\intermediate\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
     <TargetName>Bioptic Color Camera Sample App (CPP)</TargetName>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
@@ -190,14 +190,14 @@
       <SDLCheck>
       </SDLCheck>
       <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>$(SolutionDir)..\..\..\SDK\include\image_converter;$(SolutionDir)..\..\..\SDK\include\device_manager\inc;$(SolutionDir)..\..\..\SDK\include\camera_sdk\firmware_update;$(SolutionDir)..\..\..\SDK\include\camera_sdk\inc;$(SolutionDir)..\..\..\SDK\include\imaging_library\include</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\inc;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\firmware_update;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\device_manager\inc;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\image_converter;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\imaging_library\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
-      <AdditionalLibraryDirectories>$(SolutionDir)..\..\..\SDK\$(Configuration)\lib\$(PlatformShortName)</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\lib\$(PlatformShortName)\</AdditionalLibraryDirectories>
       <AdditionalDependencies>camera_imaging.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
@@ -216,8 +216,22 @@
       </Command>
     </PostBuildEvent>
     <PreBuildEvent>
-      <Command>copy /Y "$(SolutionDir)..\..\..\SDK\$(Configuration)\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"
-</Command>
+      <Command>echo Copying SDK DLLs to output directory...
+
+IF NOT EXIST "$(TargetDir)" mkdir "$(TargetDir)"
+
+IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\bin\$(PlatformShortName)\*.dll" (
+    echo Found SDK DLLs for $(Configuration)\$(PlatformShortName)
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"
+) ELSE IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\$(PlatformShortName)\*.dll" (
+    echo Falling back to Release\$(PlatformShortName)
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"
+) ELSE IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\x86\*.dll" (
+    echo Falling back to Release\x86
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\x86\*.dll" "$(TargetDir)"
+) ELSE (
+    echo WARNING: No SDK DLLs found!
+)</Command>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='DevDebug|x64'">
@@ -229,14 +243,14 @@
       <SDLCheck>
       </SDLCheck>
       <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>$(SolutionDir)\..\..\..\..\image_converter;$(SolutionDir)..\..\..\..\device_manager\inc;$(SolutionDir)..\..\..\..\camera_sdk\firmware_update;$(SolutionDir)..\..\..\..\camera_sdk\inc;$(SolutionDir)..\..\..\..\imaging_library\include</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\inc;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\firmware_update;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\device_manager\inc;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\image_converter;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\imaging_library\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
       <MinimalRebuild>false</MinimalRebuild>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
-      <AdditionalLibraryDirectories>$(SolutionDir)..\..\..\..\SCMRelease\$(PlatformShortName)-Debug\lib</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\lib\$(PlatformShortName)\</AdditionalLibraryDirectories>
       <AdditionalDependencies>camera_imaging.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <OutputFile>$(OutDir)$(TargetName)$(TargetExt)</OutputFile>
@@ -256,8 +270,22 @@
       </Command>
     </PostBuildEvent>
     <PreBuildEvent>
-      <Command>copy /Y "$(SolutionDir)..\..\..\..\SCMRelease\$(PlatformShortName)-Debug\bin\*.dll" "$(TargetDir)"
-copy /Y "$(SolutionDir)..\..\..\..\3rd_party\opencv\build\windows\$(PlatformShortName)-Debug\bin\*.dll" "$(TargetDir)"</Command>
+      <Command>echo Copying SDK DLLs to output directory...
+
+IF NOT EXIST "$(TargetDir)" mkdir "$(TargetDir)"
+
+IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\bin\$(PlatformShortName)\*.dll" (
+    echo Found SDK DLLs for $(Configuration)\$(PlatformShortName)
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"
+) ELSE IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\$(PlatformShortName)\*.dll" (
+    echo Falling back to Release\$(PlatformShortName)
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"
+) ELSE IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\x86\*.dll" (
+    echo Falling back to Release\x86
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\x86\*.dll" "$(TargetDir)"
+) ELSE (
+    echo WARNING: No SDK DLLs found!
+)</Command>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
@@ -267,13 +295,13 @@ copy /Y "$(SolutionDir)..\..\..\..\3rd_party\opencv\build\windows\$(PlatformShor
       <Optimization>Disabled</Optimization>
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>WIN32;_WINDOWS;_AFXDLL;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>$(SolutionDir)..\..\..\SDK\include\image_converter;$(SolutionDir)..\..\..\SDK\include\device_manager\inc;$(SolutionDir)..\..\..\SDK\include\camera_sdk\firmware_update;$(SolutionDir)..\..\..\SDK\include\camera_sdk\inc;$(SolutionDir)..\..\..\SDK\include\imaging_library\include</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\inc;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\firmware_update;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\device_manager\inc;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\image_converter;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\imaging_library\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
-      <AdditionalLibraryDirectories>$(SolutionDir)..\..\..\SDK\$(Configuration)\lib\$(PlatformShortName)</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\lib\$(PlatformShortName)\</AdditionalLibraryDirectories>
       <AdditionalDependencies>camera_imaging.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
@@ -292,7 +320,22 @@ copy /Y "$(SolutionDir)..\..\..\..\3rd_party\opencv\build\windows\$(PlatformShor
       </Command>
     </PostBuildEvent>
     <PreBuildEvent>
-      <Command>copy /Y "$(SolutionDir)..\..\..\SDK\$(Configuration)\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"</Command>
+      <Command>echo Copying SDK DLLs to output directory...
+
+IF NOT EXIST "$(TargetDir)" mkdir "$(TargetDir)"
+
+IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\bin\$(PlatformShortName)\*.dll" (
+    echo Found SDK DLLs for $(Configuration)\$(PlatformShortName)
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"
+) ELSE IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\$(PlatformShortName)\*.dll" (
+    echo Falling back to Release\$(PlatformShortName)
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"
+) ELSE IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\x86\*.dll" (
+    echo Falling back to Release\x86
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\x86\*.dll" "$(TargetDir)"
+) ELSE (
+    echo WARNING: No SDK DLLs found!
+)</Command>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='DevDebug|Win32'">
@@ -302,13 +345,13 @@ copy /Y "$(SolutionDir)..\..\..\..\3rd_party\opencv\build\windows\$(PlatformShor
       <Optimization>Disabled</Optimization>
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>WIN32;_WINDOWS;_AFXDLL;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>$(SolutionDir)\..\..\..\..\image_converter;$(SolutionDir)..\..\..\..\device_manager\inc;$(SolutionDir)..\..\..\..\camera_sdk\firmware_update;$(SolutionDir)..\..\..\..\camera_sdk\inc;$(SolutionDir)..\..\..\..\imaging_library\include</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\inc;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\firmware_update;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\device_manager\inc;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\image_converter;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\imaging_library\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
-      <AdditionalLibraryDirectories>$(SolutionDir)..\..\..\..\SCMRelease\$(PlatformShortName)-Debug\lib</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\lib\$(PlatformShortName)\</AdditionalLibraryDirectories>
       <AdditionalDependencies>camera_imaging.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
@@ -327,8 +370,22 @@ copy /Y "$(SolutionDir)..\..\..\..\3rd_party\opencv\build\windows\$(PlatformShor
       </Command>
     </PostBuildEvent>
     <PreBuildEvent>
-      <Command>copy /Y "$(SolutionDir)..\..\..\..\SCMRelease\$(PlatformShortName)-Debug\bin\*.dll" "$(TargetDir)"
-copy /Y "$(SolutionDir)..\..\..\..\3rd_party\opencv\build\windows\$(PlatformShortName)-Debug\bin\*.dll" "$(TargetDir)"</Command>
+      <Command>echo Copying SDK DLLs to output directory...
+
+IF NOT EXIST "$(TargetDir)" mkdir "$(TargetDir)"
+
+IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\bin\$(PlatformShortName)\*.dll" (
+    echo Found SDK DLLs for $(Configuration)\$(PlatformShortName)
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"
+) ELSE IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\$(PlatformShortName)\*.dll" (
+    echo Falling back to Release\$(PlatformShortName)
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"
+) ELSE IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\x86\*.dll" (
+    echo Falling back to Release\x86
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\x86\*.dll" "$(TargetDir)"
+) ELSE (
+    echo WARNING: No SDK DLLs found!
+)</Command>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
@@ -340,13 +397,13 @@ copy /Y "$(SolutionDir)..\..\..\..\3rd_party\opencv\build\windows\$(PlatformShor
       <IntrinsicFunctions>true</IntrinsicFunctions>
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>$(SolutionDir)..\..\..\SDK\include\image_converter;$(SolutionDir)..\..\..\SDK\include\device_manager\inc;$(SolutionDir)..\..\..\SDK\include\camera_sdk\firmware_update;$(SolutionDir)..\..\..\SDK\include\camera_sdk\inc;$(SolutionDir)..\..\..\SDK\include\imaging_library\include</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\inc;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\firmware_update;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\device_manager\inc;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\image_converter;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\imaging_library\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalLibraryDirectories>$(SolutionDir)..\..\..\SDK\$(Configuration)\lib\$(PlatformShortName)</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\lib\$(PlatformShortName)\</AdditionalLibraryDirectories>
       <AdditionalDependencies>camera_imaging.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <GenerateDebugInformation>false</GenerateDebugInformation>
     </Link>
@@ -365,7 +422,22 @@ copy /Y "$(SolutionDir)..\..\..\..\3rd_party\opencv\build\windows\$(PlatformShor
       </Command>
     </PostBuildEvent>
     <PreBuildEvent>
-      <Command>copy /Y "$(SolutionDir)..\..\..\SDK\$(Configuration)\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"</Command>
+      <Command>echo Copying SDK DLLs to output directory...
+
+IF NOT EXIST "$(TargetDir)" mkdir "$(TargetDir)"
+
+IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\bin\$(PlatformShortName)\*.dll" (
+    echo Found SDK DLLs for $(Configuration)\$(PlatformShortName)
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"
+) ELSE IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\$(PlatformShortName)\*.dll" (
+    echo Falling back to Release\$(PlatformShortName)
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"
+) ELSE IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\x86\*.dll" (
+    echo Falling back to Release\x86
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\x86\*.dll" "$(TargetDir)"
+) ELSE (
+    echo WARNING: No SDK DLLs found!
+)</Command>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='DevRelease|Win32'">
@@ -377,13 +449,13 @@ copy /Y "$(SolutionDir)..\..\..\..\3rd_party\opencv\build\windows\$(PlatformShor
       <IntrinsicFunctions>true</IntrinsicFunctions>
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>$(SolutionDir)\..\..\..\..\image_converter;$(SolutionDir)..\..\..\..\device_manager\inc;$(SolutionDir)..\..\..\..\camera_sdk\firmware_update;$(SolutionDir)..\..\..\..\camera_sdk\inc;$(SolutionDir)..\..\..\..\imaging_library\include</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\inc;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\firmware_update;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\device_manager\inc;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\image_converter;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\imaging_library\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalLibraryDirectories>$(SolutionDir)..\..\..\..\SCMRelease\$(PlatformShortName)-Release\lib</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\lib\$(PlatformShortName)\</AdditionalLibraryDirectories>
       <AdditionalDependencies>camera_imaging.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <GenerateDebugInformation>false</GenerateDebugInformation>
     </Link>
@@ -401,8 +473,27 @@ copy /Y "$(SolutionDir)..\..\..\..\3rd_party\opencv\build\windows\$(PlatformShor
       <Command>copy /Y "$(TargetDir)$(TargetFileName)" "$(SolutionDir)..\..\..\..\SCMRelease\$(PlatformShortName)-Release\bin\"</Command>
     </PostBuildEvent>
     <PreBuildEvent>
-      <Command>copy /Y "$(SolutionDir)..\..\..\..\SCMRelease\$(PlatformShortName)-Release\bin\*.dll" "$(TargetDir)"
-copy /Y "$(SolutionDir)..\..\..\..\3rd_party\opencv\build\windows\x86-Release\bin\*.dll" "$(TargetDir)"</Command>
+      <Command>echo Copying SDK DLLs to output directory...
+
+IF NOT EXIST "$(TargetDir)" mkdir "$(TargetDir)"
+
+IF "$(Configuration)"=="Debug" (
+    echo Debug build - copying Debug DLLs...
+    IF NOT EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Debug\bin\$(PlatformShortName)\*.dll" (
+        echo ERROR: Debug SDK DLLs not found at: C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Debug\bin\$(PlatformShortName)\
+        exit /b 1
+    )
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Debug\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"
+)
+
+IF "$(Configuration)"=="Release" (
+    echo Release build - copying Release DLLs...
+    IF NOT EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\$(PlatformShortName)\*.dll" (
+        echo ERROR: Release SDK DLLs not found at: C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\$(PlatformShortName)\
+        exit /b 1
+    )
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"
+)</Command>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -414,14 +505,14 @@ copy /Y "$(SolutionDir)..\..\..\..\3rd_party\opencv\build\windows\x86-Release\bi
       <IntrinsicFunctions>true</IntrinsicFunctions>
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>$(SolutionDir)..\..\..\SDK\include\image_converter;$(SolutionDir)..\..\..\SDK\include\device_manager\inc;$(SolutionDir)..\..\..\SDK\include\camera_sdk\firmware_update;$(SolutionDir)..\..\..\SDK\include\camera_sdk\inc;$(SolutionDir)..\..\..\SDK\include\imaging_library\include</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\inc;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\firmware_update;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\device_manager\inc;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\image_converter;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\imaging_library\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalLibraryDirectories>$(SolutionDir)..\..\..\SDK\$(Configuration)\lib\$(PlatformShortName)</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\lib\$(PlatformShortName)\</AdditionalLibraryDirectories>
       <AdditionalDependencies>camera_imaging.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <GenerateDebugInformation>false</GenerateDebugInformation>
     </Link>
@@ -440,8 +531,22 @@ copy /Y "$(SolutionDir)..\..\..\..\3rd_party\opencv\build\windows\x86-Release\bi
       </Command>
     </PostBuildEvent>
     <PreBuildEvent>
-      <Command>copy /Y "$(SolutionDir)..\..\..\SDK\$(Configuration)\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"
-      </Command>
+      <Command>echo Copying SDK DLLs to output directory...
+
+IF NOT EXIST "$(TargetDir)" mkdir "$(TargetDir)"
+
+IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\bin\$(PlatformShortName)\*.dll" (
+    echo Found SDK DLLs for $(Configuration)\$(PlatformShortName)
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"
+) ELSE IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\$(PlatformShortName)\*.dll" (
+    echo Falling back to Release\$(PlatformShortName)
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"
+) ELSE IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\x86\*.dll" (
+    echo Falling back to Release\x86
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\x86\*.dll" "$(TargetDir)"
+) ELSE (
+    echo WARNING: No SDK DLLs found!
+)</Command>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='DevRelease|x64'">
@@ -453,14 +558,14 @@ copy /Y "$(SolutionDir)..\..\..\..\3rd_party\opencv\build\windows\x86-Release\bi
       <IntrinsicFunctions>true</IntrinsicFunctions>
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>$(SolutionDir)\..\..\..\..\image_converter;$(SolutionDir)..\..\..\..\device_manager\inc;$(SolutionDir)..\..\..\..\camera_sdk\firmware_update;$(SolutionDir)..\..\..\..\camera_sdk\inc;$(SolutionDir)..\..\..\..\imaging_library\include</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\inc;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\firmware_update;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\device_manager\inc;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\image_converter;C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\imaging_library\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalLibraryDirectories>$(SolutionDir)..\..\..\..\SCMRelease\$(PlatformShortName)-Release\lib</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\lib\$(PlatformShortName)\</AdditionalLibraryDirectories>
       <AdditionalDependencies>camera_imaging.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <GenerateDebugInformation>false</GenerateDebugInformation>
     </Link>
@@ -479,14 +584,40 @@ copy /Y "$(SolutionDir)..\..\..\..\3rd_party\opencv\build\windows\x86-Release\bi
       </Command>
     </PostBuildEvent>
     <PreBuildEvent>
-      <Command>copy /Y "$(SolutionDir)..\..\..\..\SCMRelease\$(PlatformShortName)-Release\bin\*.dll" "$(TargetDir)"
-copy /Y "$(SolutionDir)..\..\..\..\3rd_party\opencv\build\windows\$(PlatformShortName)-Release\bin\*.dll" "$(TargetDir)"</Command>
+      <Command>echo Copying SDK DLLs to output directory...
+
+IF NOT EXIST "$(TargetDir)" mkdir "$(TargetDir)"
+
+IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\bin\$(PlatformShortName)\*.dll" (
+    echo Found SDK DLLs for $(Configuration)\$(PlatformShortName)
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"
+) ELSE IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\$(PlatformShortName)\*.dll" (
+    echo Falling back to Release\$(PlatformShortName)
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\$(PlatformShortName)\*.dll" "$(TargetDir)"
+) ELSE IF EXIST "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\x86\*.dll" (
+    echo Falling back to Release\x86
+    copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\x86\*.dll" "$(TargetDir)"
+) ELSE (
+    echo WARNING: No SDK DLLs found!
+)</Command>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="..\..\..\..\..\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\inc\camera_enums.h" />
+    <ClInclude Include="..\..\..\..\..\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\inc\camera_types.h" />
+    <ClInclude Include="..\..\..\..\..\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\inc\zebra_camera.h" />
+    <ClInclude Include="..\..\..\..\..\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\inc\zebra_camera_manager.h" />
+    <ClInclude Include="..\..\..\..\..\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\imaging_library\include\camera_bounding_box_factory.h" />
+    <ClInclude Include="camera_enums.h" />
+    <ClInclude Include="camera_types.h" />
+    <ClInclude Include="device_manager.h" />
+    <ClInclude Include="device_manager_types.h" />
+    <ClInclude Include="image_converter.h" />
     <ClInclude Include="resource.h" />
     <ClInclude Include="stdafx.h" />
     <ClInclude Include="targetver.h" />
+    <ClInclude Include="zebra_camera.h" />
+    <ClInclude Include="zebra_camera_manager.h" />
     <ClInclude Include="zebra_camera_sdk_sample_application.h" />
     <ClInclude Include="zebra_camera_sdk_sample_application_dlg.h" />
   </ItemGroup>

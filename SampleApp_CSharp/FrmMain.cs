@@ -510,7 +510,7 @@ namespace CameraSDKSampleApp
             imageBuffer = null;
         }
 
-        private void Camera_OnProduceImageEvent(ref object imageBuffer, int length, int width, int height, int imageType, int weightData, int weightUnit)
+        private void Camera_OnProduceImageEvent(ref object imageBuffer, int length, int width, int height, int imageType, int weightData, int weightUnit, int imageNumber)
         {
             Camera_OnImageEvent(ref produceImage, imageBuffer, length, width, height, imageType, "Produce Image", weightData: weightData, weightUnit: weightUnit);
             imageBuffer = null;
