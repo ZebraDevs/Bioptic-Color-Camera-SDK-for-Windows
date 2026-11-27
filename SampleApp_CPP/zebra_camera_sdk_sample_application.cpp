@@ -12,14 +12,12 @@
 
 
 // CZebraCameraSDKSampleApplicationApp
-
 BEGIN_MESSAGE_MAP(CZebraCameraSDKSampleApplicationApp, CWinApp)
 	ON_COMMAND(ID_HELP, &CWinApp::OnHelp)
 END_MESSAGE_MAP()
 
 
 // CZebraCameraSDKSampleApplicationApp construction
-
 CZebraCameraSDKSampleApplicationApp::CZebraCameraSDKSampleApplicationApp()
 {
 	// support Restart Manager
@@ -27,19 +25,14 @@ CZebraCameraSDKSampleApplicationApp::CZebraCameraSDKSampleApplicationApp()
 
 	// TODO: add construction code here,
 	// Place all significant initialization in InitInstance
-
-
-
 }
 
 
 // The one and only CZebraCameraSDKSampleApplicationApp object
-
 CZebraCameraSDKSampleApplicationApp theApp;
 
 
 // CZebraCameraSDKSampleApplicationApp initialization
-
 BOOL CZebraCameraSDKSampleApplicationApp::InitInstance()
 {
 	// InitCommonControlsEx() is required on Windows XP if an application
@@ -53,7 +46,6 @@ BOOL CZebraCameraSDKSampleApplicationApp::InitInstance()
 	InitCommonControlsEx(&InitCtrls);
 
 	CWinApp::InitInstance();
-
 
 	AfxEnableControlContainer();
 
@@ -106,4 +98,3 @@ BOOL CZebraCameraSDKSampleApplicationApp::InitInstance()
 	//  application, rather than start the application's message pump.
 	return FALSE;
 }
-

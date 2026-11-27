@@ -31,7 +31,7 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(About));
             this.Button_ok = new System.Windows.Forms.Button();
             this.iconZebra = new System.Windows.Forms.PictureBox();
-            this.fistLine = new System.Windows.Forms.Label();
+            this.firstLine = new System.Windows.Forms.Label();
             this.secondLine = new System.Windows.Forms.Label();
             this.thirdLine = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.iconZebra)).BeginInit();
@@ -45,7 +45,7 @@
             this.Button_ok.TabIndex = 0;
             this.Button_ok.Text = "OK";
             this.Button_ok.UseVisualStyleBackColor = true;
-            this.Button_ok.Click += new System.EventHandler(this.Button_ok_Click);
+            this.Button_ok.Click += new System.EventHandler(this.BtnOk_Click);
             // 
             // iconZebra
             // 
@@ -58,11 +58,11 @@
             // 
             // fistLine
             // 
-            this.fistLine.AutoSize = true;
-            this.fistLine.Location = new System.Drawing.Point(95, 22);
-            this.fistLine.Name = "fistLine";
-            this.fistLine.Size = new System.Drawing.Size(0, 13);
-            this.fistLine.TabIndex = 2;
+            this.firstLine.AutoSize = true;
+            this.firstLine.Location = new System.Drawing.Point(95, 22);
+            this.firstLine.Name = "firstLine";
+            this.firstLine.Size = new System.Drawing.Size(0, 13);
+            this.firstLine.TabIndex = 2;
             // 
             // secondLine
             // 
@@ -87,7 +87,7 @@
             this.ClientSize = new System.Drawing.Size(468, 144);
             this.Controls.Add(this.thirdLine);
             this.Controls.Add(this.secondLine);
-            this.Controls.Add(this.fistLine);
+            this.Controls.Add(this.firstLine);
             this.Controls.Add(this.iconZebra);
             this.Controls.Add(this.Button_ok);
             this.Name = "About";
@@ -104,7 +104,7 @@
 
         private System.Windows.Forms.Button Button_ok;
         private System.Windows.Forms.PictureBox iconZebra;
-        private System.Windows.Forms.Label fistLine;
+        private System.Windows.Forms.Label firstLine;
         private System.Windows.Forms.Label secondLine;
         private System.Windows.Forms.Label thirdLine;
     }

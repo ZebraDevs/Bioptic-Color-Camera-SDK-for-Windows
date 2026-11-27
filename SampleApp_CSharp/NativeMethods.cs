@@ -67,5 +67,15 @@ namespace CameraSDKSampleApp
         /// <returns>Returns true if bounding box detected</returns>
         [DllImport("image_proc.dll", CallingConvention = CallingConvention.Cdecl)]
         internal static extern bool DetectBoundingBox(IntPtr input_frame_buffer, int length, int image_width, int image_height, int image_type, ref int x1, ref int y1, ref int x2, ref int y2);
+
+        /// <summary>
+        /// Detect red illumination
+        /// </summary>
+        /// <param name="image_width">input image width</param>
+        /// <param name="image_height">input image height</param>
+        /// <param name="image_data">Input image data to be analyzed for red illumination.</param>
+        /// <returns>If the function succeeds, the return value is nonzero. If the function fails, the return value is zero. </returns>
+        [DllImport("image_proc.dll", CallingConvention = CallingConvention.Cdecl)]
+        internal static extern bool isRedIlluminationPresent(int image_width, int image_height, byte[] image_data);
     }
 }

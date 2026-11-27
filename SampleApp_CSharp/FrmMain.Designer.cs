@@ -60,6 +60,8 @@
             this.txtModelNumber = new System.Windows.Forms.TextBox();
             this.label3 = new System.Windows.Forms.Label();
             this.groupBox5 = new System.Windows.Forms.GroupBox();
+            this.label35 = new System.Windows.Forms.Label();
+            this.txtCameraStream = new System.Windows.Forms.TextBox();
             this.label34 = new System.Windows.Forms.Label();
             this.txtWeightData = new System.Windows.Forms.TextBox();
             this.pictureBoxDeviceAwake = new System.Windows.Forms.PictureBox();
@@ -155,8 +157,10 @@
             this.btnBrowsImageSaveLocation = new System.Windows.Forms.Button();
             this.txtImageSaveLocation = new System.Windows.Forms.TextBox();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
-            this.txtCameraStream = new System.Windows.Forms.TextBox();
-            this.label35 = new System.Windows.Forms.Label();
+            this.btnNextImage = new System.Windows.Forms.Button();
+            this.label36 = new System.Windows.Forms.Label();
+            this.txtRedIllumination = new System.Windows.Forms.TextBox();
+            this.chkRedIllumination = new System.Windows.Forms.CheckBox();
             ((System.ComponentModel.ISupportInitialize)(this.picImage)).BeginInit();
             this.groupBox1.SuspendLayout();
             this.groupBox5.SuspendLayout();
@@ -183,7 +187,7 @@
             this.picImage.Location = new System.Drawing.Point(16, 25);
             this.picImage.Margin = new System.Windows.Forms.Padding(2);
             this.picImage.Name = "picImage";
-            this.picImage.Size = new System.Drawing.Size(402, 323);
+            this.picImage.Size = new System.Drawing.Size(402, 302);
             this.picImage.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.picImage.TabIndex = 1;
             this.picImage.TabStop = false;
@@ -249,7 +253,7 @@
             // chkContImageEvent
             // 
             this.chkContImageEvent.AutoSize = true;
-            this.chkContImageEvent.Location = new System.Drawing.Point(548, 182);
+            this.chkContImageEvent.Location = new System.Drawing.Point(548, 184);
             this.chkContImageEvent.Margin = new System.Windows.Forms.Padding(2);
             this.chkContImageEvent.Name = "chkContImageEvent";
             this.chkContImageEvent.Size = new System.Drawing.Size(142, 17);
@@ -261,7 +265,7 @@
             // chkSnapshotImageEvent
             // 
             this.chkSnapshotImageEvent.AutoSize = true;
-            this.chkSnapshotImageEvent.Location = new System.Drawing.Point(548, 211);
+            this.chkSnapshotImageEvent.Location = new System.Drawing.Point(548, 209);
             this.chkSnapshotImageEvent.Margin = new System.Windows.Forms.Padding(2);
             this.chkSnapshotImageEvent.Name = "chkSnapshotImageEvent";
             this.chkSnapshotImageEvent.Size = new System.Drawing.Size(134, 17);
@@ -273,7 +277,7 @@
             // chkProduceImageEvent
             // 
             this.chkProduceImageEvent.AutoSize = true;
-            this.chkProduceImageEvent.Location = new System.Drawing.Point(548, 271);
+            this.chkProduceImageEvent.Location = new System.Drawing.Point(548, 262);
             this.chkProduceImageEvent.Margin = new System.Windows.Forms.Padding(2);
             this.chkProduceImageEvent.Name = "chkProduceImageEvent";
             this.chkProduceImageEvent.Size = new System.Drawing.Size(129, 17);
@@ -513,6 +517,9 @@
             // 
             // groupBox5
             // 
+            this.groupBox5.Controls.Add(this.txtRedIllumination);
+            this.groupBox5.Controls.Add(this.label36);
+            this.groupBox5.Controls.Add(this.btnNextImage);
             this.groupBox5.Controls.Add(this.label35);
             this.groupBox5.Controls.Add(this.txtCameraStream);
             this.groupBox5.Controls.Add(this.label34);
@@ -541,6 +548,24 @@
             this.groupBox5.TabStop = false;
             this.groupBox5.Text = "Event Viewer";
             // 
+            // label35
+            // 
+            this.label35.AutoSize = true;
+            this.label35.Location = new System.Drawing.Point(446, 234);
+            this.label35.Name = "label35";
+            this.label35.Size = new System.Drawing.Size(79, 13);
+            this.label35.TabIndex = 43;
+            this.label35.Text = "Camera Stream";
+            // 
+            // txtCameraStream
+            // 
+            this.txtCameraStream.BackColor = System.Drawing.SystemColors.ButtonFace;
+            this.txtCameraStream.Enabled = false;
+            this.txtCameraStream.Location = new System.Drawing.Point(548, 230);
+            this.txtCameraStream.Name = "txtCameraStream";
+            this.txtCameraStream.Size = new System.Drawing.Size(130, 20);
+            this.txtCameraStream.TabIndex = 42;
+            // 
             // label34
             // 
             this.label34.AutoSize = true;
@@ -562,7 +587,7 @@
             // pictureBoxDeviceAwake
             // 
             this.pictureBoxDeviceAwake.BackColor = System.Drawing.SystemColors.ControlLight;
-            this.pictureBoxDeviceAwake.Location = new System.Drawing.Point(548, 264);
+            this.pictureBoxDeviceAwake.Location = new System.Drawing.Point(548, 295);
             this.pictureBoxDeviceAwake.Name = "pictureBoxDeviceAwake";
             this.pictureBoxDeviceAwake.Size = new System.Drawing.Size(22, 22);
             this.pictureBoxDeviceAwake.SizeMode = System.Windows.Forms.PictureBoxSizeMode.AutoSize;
@@ -572,7 +597,7 @@
             // label33
             // 
             this.label33.AutoSize = true;
-            this.label33.Location = new System.Drawing.Point(446, 268);
+            this.label33.Location = new System.Drawing.Point(446, 299);
             this.label33.Name = "label33";
             this.label33.Size = new System.Drawing.Size(77, 13);
             this.label33.TabIndex = 38;
@@ -693,6 +718,7 @@
             // 
             // groupBox6
             // 
+            this.groupBox6.Controls.Add(this.chkRedIllumination);
             this.groupBox6.Controls.Add(this.chkCameraStreamStatusEvent);
             this.groupBox6.Controls.Add(this.chkDetectBoundingBox);
             this.groupBox6.Controls.Add(this.btnSetBackground);
@@ -771,7 +797,7 @@
             // chkCameraStreamStatusEvent
             // 
             this.chkCameraStreamStatusEvent.AutoSize = true;
-            this.chkCameraStreamStatusEvent.Location = new System.Drawing.Point(548, 331);
+            this.chkCameraStreamStatusEvent.Location = new System.Drawing.Point(548, 315);
             this.chkCameraStreamStatusEvent.Margin = new System.Windows.Forms.Padding(2);
             this.chkCameraStreamStatusEvent.Name = "chkCameraStreamStatusEvent";
             this.chkCameraStreamStatusEvent.Size = new System.Drawing.Size(126, 17);
@@ -783,7 +809,7 @@
             // chkDetectBoundingBox
             // 
             this.chkDetectBoundingBox.AutoSize = true;
-            this.chkDetectBoundingBox.Location = new System.Drawing.Point(548, 359);
+            this.chkDetectBoundingBox.Location = new System.Drawing.Point(548, 364);
             this.chkDetectBoundingBox.Margin = new System.Windows.Forms.Padding(2);
             this.chkDetectBoundingBox.Name = "chkDetectBoundingBox";
             this.chkDetectBoundingBox.Size = new System.Drawing.Size(127, 17);
@@ -794,7 +820,7 @@
             // 
             // btnSetBackground
             // 
-            this.btnSetBackground.Location = new System.Drawing.Point(391, 349);
+            this.btnSetBackground.Location = new System.Drawing.Point(392, 354);
             this.btnSetBackground.Name = "btnSetBackground";
             this.btnSetBackground.Size = new System.Drawing.Size(143, 27);
             this.btnSetBackground.TabIndex = 85;
@@ -805,7 +831,7 @@
             // chkDecodeSessionStatusEvent
             // 
             this.chkDecodeSessionStatusEvent.AutoSize = true;
-            this.chkDecodeSessionStatusEvent.Location = new System.Drawing.Point(548, 303);
+            this.chkDecodeSessionStatusEvent.Location = new System.Drawing.Point(548, 289);
             this.chkDecodeSessionStatusEvent.Margin = new System.Windows.Forms.Padding(2);
             this.chkDecodeSessionStatusEvent.Name = "chkDecodeSessionStatusEvent";
             this.chkDecodeSessionStatusEvent.Size = new System.Drawing.Size(135, 17);
@@ -1263,7 +1289,7 @@
             // 
             this.chkDecodeImageEvent.AutoSize = true;
             this.chkDecodeImageEvent.Enabled = false;
-            this.chkDecodeImageEvent.Location = new System.Drawing.Point(548, 240);
+            this.chkDecodeImageEvent.Location = new System.Drawing.Point(548, 235);
             this.chkDecodeImageEvent.Margin = new System.Windows.Forms.Padding(2);
             this.chkDecodeImageEvent.Name = "chkDecodeImageEvent";
             this.chkDecodeImageEvent.Size = new System.Drawing.Size(127, 17);
@@ -1573,23 +1599,43 @@
             this.groupBox2.TabStop = false;
             this.groupBox2.Text = "Event Log";
             // 
-            // txtCameraStream
+            // btnNextImage
             // 
-            this.txtCameraStream.BackColor = System.Drawing.SystemColors.ButtonFace;
-            this.txtCameraStream.Enabled = false;
-            this.txtCameraStream.Location = new System.Drawing.Point(548, 230);
-            this.txtCameraStream.Name = "txtCameraStream";
-            this.txtCameraStream.Size = new System.Drawing.Size(130, 20);
-            this.txtCameraStream.TabIndex = 42;
+            this.btnNextImage.Location = new System.Drawing.Point(16, 336);
+            this.btnNextImage.Name = "btnNextImage";
+            this.btnNextImage.Size = new System.Drawing.Size(75, 23);
+            this.btnNextImage.TabIndex = 44;
+            this.btnNextImage.Text = "Next Image";
+            this.btnNextImage.UseVisualStyleBackColor = true;
+            this.btnNextImage.Click += new System.EventHandler(this.button1_Click);
             // 
-            // label35
+            // label36
             // 
-            this.label35.AutoSize = true;
-            this.label35.Location = new System.Drawing.Point(446, 234);
-            this.label35.Name = "label35";
-            this.label35.Size = new System.Drawing.Size(79, 13);
-            this.label35.TabIndex = 43;
-            this.label35.Text = "Camera Stream";
+            this.label36.AutoSize = true;
+            this.label36.Location = new System.Drawing.Point(446, 267);
+            this.label36.Name = "label36";
+            this.label36.Size = new System.Drawing.Size(82, 13);
+            this.label36.TabIndex = 45;
+            this.label36.Text = "Red Illumination";
+            // 
+            // txtRedIllumination
+            // 
+            this.txtRedIllumination.BackColor = System.Drawing.SystemColors.ButtonFace;
+            this.txtRedIllumination.Enabled = false;
+            this.txtRedIllumination.Location = new System.Drawing.Point(548, 264);
+            this.txtRedIllumination.Name = "txtRedIllumination";
+            this.txtRedIllumination.Size = new System.Drawing.Size(130, 20);
+            this.txtRedIllumination.TabIndex = 46;
+            // 
+            // chkRedIllumination
+            // 
+            this.chkRedIllumination.AutoSize = true;
+            this.chkRedIllumination.Location = new System.Drawing.Point(548, 340);
+            this.chkRedIllumination.Name = "chkRedIllumination";
+            this.chkRedIllumination.Size = new System.Drawing.Size(101, 17);
+            this.chkRedIllumination.TabIndex = 88;
+            this.chkRedIllumination.Text = "Red Illumination";
+            this.chkRedIllumination.UseVisualStyleBackColor = true;
             // 
             // FrmMain
             // 
@@ -1765,6 +1811,10 @@
         private System.Windows.Forms.CheckBox chkCameraStreamStatusEvent;
         private System.Windows.Forms.Label label35;
         private System.Windows.Forms.TextBox txtCameraStream;
+        private System.Windows.Forms.TextBox txtRedIllumination;
+        private System.Windows.Forms.Label label36;
+        private System.Windows.Forms.Button btnNextImage;
+        private System.Windows.Forms.CheckBox chkRedIllumination;
     }
 }
 
