@@ -70,6 +70,7 @@
 #define IDC_EDIT_SIZE                   1036
 #define IDC_CHECK_CONTINUOUS_IMAGE_EVENT 1037
 #define IDC_STATIC_IMAGE_EVENT_DISPLAY  1038
+#define IDC_STATIC_RED_ILLUMINATION_TEXT 1038
 #define IDC_STATIC_IMAGE_VIEW           1039
 #define IDC_EDIT14                      1040
 #define IDC_EDIT_FORMAT                 1040
@@ -133,12 +134,19 @@
 #define IDC_EDIT_WEIGHT_DATA2           1076
 #define IDC_EDIT_CAMERA_STREAM          1076
 #define IDC_EDIT_CAMERA_STREA0M         1076
+#define IDC_EDIT_RED_ILLUMINATION       1077
 #define IDC_BUTTON_REBBOTCHECK          1078
+#define IDC_CHECK_RED_ILLUMINATION_EVENT2 1078
+#define IDC_CHECK_RED_ILLUMINATION_EVENT 1078
 #define IDC_BUTTON4                     1079
 #define IDC_BUTTON_RETRIEVE_CONFIG      1079
 #define IDC_BUTTON_LOAD_CONFIG          1080
 #define IDC_BUTTON_SET_BACKGROUND       1082
 #define IDC_PICTURE_DEVICE_AWAKE_STATUS 1083
+#define IDC_BUTTON1                     1084
+#define IDC_NEXT_IMAGE_BUTTON           1084
+#define IDC_CHECK7                      1086
+#define IDC_SDK_VERSION_TEXT            1087
 
 // Next default values for new objects
 // 
@@ -146,7 +154,7 @@
 #ifndef APSTUDIO_READONLY_SYMBOLS
 #define _APS_NEXT_RESOURCE_VALUE        152
 #define _APS_NEXT_COMMAND_VALUE         32771
-#define _APS_NEXT_CONTROL_VALUE         1084
+#define _APS_NEXT_CONTROL_VALUE         1087
 #define _APS_NEXT_SYMED_VALUE           101
 #endif
 #endif

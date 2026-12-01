@@ -1,8 +1,7 @@
-﻿using System;
-using System.Windows.Forms;
-
+﻿using BiopticColorCamera;
+using System;
 using System.Reflection;
-
+using System.Windows.Forms;
 
 namespace CameraSDKSampleApp
 {
@@ -13,47 +12,47 @@ namespace CameraSDKSampleApp
             InitializeComponent();
         }
 
-        private void Button_ok_Click(object sender, EventArgs e)
+        private void BtnOk_Click(object sender, EventArgs e)
         {
-            this.Close();
+            Close();
         }
 
         private void About_Load(object sender, EventArgs e)
         {
-            // Get the AssemblyInfo class.
-            AssemblyInfo info = new AssemblyInfo();
+            var info = new AssemblyInfo();
+            try
+            {
+                var sdkCamera = new Camera();
+                sdkCamera.GetVersion(out int major, out int minor, out int patch, out int build);
+                firstLine.Text = $"{info.Description}, Version: {major}.{minor}.{patch}.{build}";
+            }
+            catch
+            {
+                firstLine.Text = $"{info.Description}, Version: unavailable";
+            }
 
-            // Display the values.
-            fistLine.Text = info.Description + ", Version" + info.FileVersion;
-            secondLine.Text =info.Title + ", Version" + info.AssemblyVersion;
-            thirdLine.Text = info.Copyright;
-           
-        }        
+            secondLine.Text = info.Copyright;
+        }
     }
 
-    #region reading_assemblyInfo_class
     public class AssemblyInfo
-    {   
-        public string Title, Description, Copyright, AssemblyVersion, FileVersion;
+    {
+        public string Title { get; }
+        public string Description { get; }
+        public string Copyright { get; }
+        public string AssemblyVersion { get; }
+        public string FileVersion { get; }
 
-        // Return a particular assembly attribute value.
-        public static T GetAssemblyAttribute<T>(Assembly assembly)
-            where T : Attribute
+        public static T GetAssemblyAttribute<T>(Assembly assembly) where T : Attribute
         {
-            // Get attributes of this type.
-            object[] attributes =
-                assembly.GetCustomAttributes(typeof(T), true);
-
-            // If we didn't get anything, return null.
-            if ((attributes == null) || (attributes.Length == 0))
+            object[] attributes = assembly.GetCustomAttributes(typeof(T), true);
+            if (attributes == null || attributes.Length == 0)
+            {
                 return null;
-
-            // Convert the first attribute value into
-            // the desired type and return it.
+            }
             return (T)attributes[0];
         }
 
-        // Constructors.
         public AssemblyInfo()
             : this(Assembly.GetExecutingAssembly())
         {
@@ -61,25 +60,19 @@ namespace CameraSDKSampleApp
 
         public AssemblyInfo(Assembly assembly)
         {
-            // Get values from the assembly.
-            AssemblyTitleAttribute titleAttr = GetAssemblyAttribute<AssemblyTitleAttribute>(assembly);
+            var titleAttr = GetAssemblyAttribute<AssemblyTitleAttribute>(assembly);
             if (titleAttr != null) Title = titleAttr.Title;
 
-            AssemblyDescriptionAttribute assemblyAttr = GetAssemblyAttribute<AssemblyDescriptionAttribute>(assembly);
-            if (assemblyAttr != null) Description =assemblyAttr.Description;
+            var descriptionAttr = GetAssemblyAttribute<AssemblyDescriptionAttribute>(assembly);
+            if (descriptionAttr != null) Description = descriptionAttr.Description;
 
-            AssemblyCopyrightAttribute copyrightAttr = GetAssemblyAttribute<AssemblyCopyrightAttribute>(assembly);
+            var copyrightAttr = GetAssemblyAttribute<AssemblyCopyrightAttribute>(assembly);
             if (copyrightAttr != null) Copyright = copyrightAttr.Copyright;
 
-            AssemblyVersion = assembly.GetName().Version.ToString();
+            AssemblyVersion = assembly.GetName().Version?.ToString() ?? string.Empty;
 
-            AssemblyFileVersionAttribute fileVersionAttr = GetAssemblyAttribute<AssemblyFileVersionAttribute>(assembly);
-            if (fileVersionAttr != null) FileVersion =
-                fileVersionAttr.Version;
+            var fileVersionAttr = GetAssemblyAttribute<AssemblyFileVersionAttribute>(assembly);
+            if (fileVersionAttr != null) FileVersion = fileVersionAttr.Version;
         }
     }
-
-    #endregion
-
-
 }
