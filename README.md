@@ -13,7 +13,7 @@ The following are required to build and run the C++ and C# sample applications:
 | **.NET Framework** | 4.5 or higher |
 | **Zebra Color Camera SDK** | Must be installed from [Zebra Support Downloads](https://www.zebra.com/us/en/support-downloads/software/scanner-software/color-camera-sdk-for-windows.html) |
 
-> **Note:** The sample applications need to place inside **default SDK installation location** for link to header files (`.h`), library files (`.lib`), and DLL files (`.dll`). If the SDK or Sample apps are not in the default location, you will need to adjust the build configuration (see Build Configuration below).
+> **Note:** The sample applications need to place inside `C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\Sample Applications\src\` for link to header files (`.h`), library files (`.lib`), and DLL files (`.dll`). If the SDK or Sample apps are not in the default location, you will need to adjust the build configuration (see Build Configuration below).
 
 ## Getting Started
 
