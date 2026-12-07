@@ -69,7 +69,7 @@ $(SolutionDir)..\..\..\SDK\$(Configuration)\lib\$(PlatformShortName)
 
 ### Pre-Build Event (DLL Copy)
 
-A post-build event is configured to copy the required SDK DLLs to the output directory. The script is as follows:
+A pre-build event is configured to copy the required SDK DLLs to the output directory. The script is as follows:
 
 ```batch
 IF "$(ConfigurationName)"=="Release" goto release_build
