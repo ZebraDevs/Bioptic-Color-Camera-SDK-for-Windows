@@ -13,7 +13,7 @@ The following are required to build and run the C++ and C# sample applications:
 | **.NET Framework** | 4.5 or higher |
 | **Zebra Color Camera SDK** | Must be installed from [Zebra Support Downloads](https://www.zebra.com/us/en/support-downloads/software/scanner-software/color-camera-sdk-for-windows.html) |
 
-> **Note:** The sample applications dynamically link to header files (`.h`), library files (`.lib`), and DLL files (`.dll`) from the **default SDK installation location**. If the SDK is not installed in the default location, you will need to adjust the build configuration (see Build Configuration below).
+> **Note:** The sample applications need to place inside **default SDK installation location** for link to header files (`.h`), library files (`.lib`), and DLL files (`.dll`). If the SDK or Sample apps are not in the default location, you will need to adjust the build configuration (see Build Configuration below).
 
 ## Getting Started
 
@@ -43,18 +43,18 @@ git clone https://github.com/ZebraDevs/Bioptic-Color-Camera-SDK-for-Windows.git
 
 ## Build Configuration
 
-The sample applications are pre-configured to link against SDK files from the **default installation path**. If your SDK is installed in a non-default location, the following build settings need to be adjusted in the Visual Studio project properties.
+If SDK or Sample apps are placed in a non-default location, the following build settings need to be adjusted in the Visual Studio project properties.
 
 ### C++ Additional Include Directories
 
 The following SDK header include paths are configured under **Project Properties → C/C++ → General → Additional Include Directories**:
 
 ```
-C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\inc
-C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\camera_sdk\firmware_update
-C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\device_manager\inc
-C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\image_converter
-C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\include\imaging_library\include
+$(SolutionDir)..\..\..\SDK\include\image_converter
+$(SolutionDir)..\..\..\SDK\include\device_manager\inc
+$(SolutionDir)..\..\..\SDK\include\camera_sdk\firmware_update
+$(SolutionDir)..\..\..\SDK\include\camera_sdk\inc
+$(SolutionDir)..\..\..\SDK\include\imaging_library\include
 ```
 
 ### Linker Additional Library Directories
@@ -62,12 +62,12 @@ C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\in
 The library path is configured under **Project Properties → Linker → General → Additional Library Directories**:
 
 ```
-C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\$(Configuration)\lib\$(PlatformShortName)\
+$(SolutionDir)..\..\..\SDK\$(Configuration)\lib\$(PlatformShortName)
 ```
 
 > `$(Configuration)` resolves to `Debug` or `Release` and `$(PlatformShortName)` resolves to `x86` based on your active build configuration and platform.
 
-### Post-Build Event (DLL Copy)
+### Pre-Build Event (DLL Copy)
 
 A post-build event is configured to copy the required SDK DLLs to the output directory. The script is as follows:
 
@@ -80,25 +80,17 @@ exit /b 1
 
 :debug_build
 echo debug_build
-copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Debug\bin\x86\*.dll" "$(TargetDir)"
+copy /Y "$(SolutionDir)..\..\..\SDK\$(Configuration)\bin\x86\*.dll" "$(TargetDir)"
 goto end
 
 :release_build
 echo release_build
-copy /Y "C:\Program Files (x86)\Zebra Technologies\Barcode Scanners\Bioptic Camera\SDK\Release\bin\x86\*.dll" "$(TargetDir)"
+copy /Y "$(SolutionDir)..\..\..\SDK\$(Configuration)\bin\x86\*.dll" "$(TargetDir)"
 goto end
 
 :end
 echo Done copying SDK DLLs.
 ```
-
-### Adjusting for a Non-Default Installation Path
-
-If the Zebra Color Camera SDK is **not** installed at the default path, update the following in your Visual Studio project:
-
-1. **C/C++ → General → Additional Include Directories** – Update all five include paths listed above.
-2. **Linker → General → Additional Library Directories** – Update the library directory path.
-3. **Build Events → Post-Build Event → Command Line** – Update the DLL copy paths in the post-build script.
 
 ## Documentation
 For more information about the SDK and APIs, go to [https://techdocs.zebra.com/dcs/scanners/camera-sdk-windows/about/](https://techdocs.zebra.com/dcs/scanners/camera-sdk-windows/about/) or visit the [forums](https://developer.zebra.com/community/technologies/advanced-data-capture).
